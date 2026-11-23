@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.cache/
+.env
+.env.local
+cipher-debug.json
+generated-puzzles-public.json
+generated-puzzles-private.json
+puzzles_private.json
+
+/generated/prisma

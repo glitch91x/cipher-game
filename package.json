@@ -1,0 +1,29 @@
+{
+  "name": "cipher-engine-huggingface",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/index.ts",
+    "generate:llm": "tsx src/index.ts --llm",
+    "generate:import": "tsx src/import.ts",
+    "import:supabase": "tsx src/import-supabase.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "generate:batch": "tsx src/batch.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prisma": "^7.10.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@prisma/client": "^7.10.1",
+    "@supabase/server": "^1.9.2",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.119.2",
+    "dotenv": "^16.4.7"
+  }
+}

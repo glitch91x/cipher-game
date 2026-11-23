@@ -1,0 +1,516 @@
+{
+  "totalPuzzles": 100,
+  "validPuzzles": 97,
+  "invalidPuzzles": 3,
+  "results": [
+    {
+      "puzzleId": "P001",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P002",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P003",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P004",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P005",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P006",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P007",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P008",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P009",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P010",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P011",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P012",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P013",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P014",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P015",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P016",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P017",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P018",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P019",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P020",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P021",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P022",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P023",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P024",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P025",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P026",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P027",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P028",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P029",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P030",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P031",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P032",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P033",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P034",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P035",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P036",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P037",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P038",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P039",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P040",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P041",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P042",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P043",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P044",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P045",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P046",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P047",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P048",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P049",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P050",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P051",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P052",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P053",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P054",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P055",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P056",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P057",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P058",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P059",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P060",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P061",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P062",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P063",
+      "valid": false,
+      "errors": [
+        "Rule 18: Message 23 contains keyword2 \"STAGE\" as substring of a larger word"
+      ]
+    },
+    {
+      "puzzleId": "P064",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P065",
+      "valid": false,
+      "errors": [
+        "Rule 3: keyword1 \"PASSPORT\" has 4 occurrences, expected 3",
+        "Rule 9: Non-target message 6 contains keyword1 \"PASSPORT\""
+      ]
+    },
+    {
+      "puzzleId": "P066",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P067",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P068",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P069",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P070",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P071",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P072",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P073",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P074",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P075",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P076",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P077",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P078",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P079",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P080",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P081",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P082",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P083",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P084",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P085",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P086",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P087",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P088",
+      "valid": false,
+      "errors": [
+        "Rule 3: keyword1 \"COMPILER\" has 4 occurrences, expected 3",
+        "Rule 9: Non-target message 22 contains keyword1 \"COMPILER\""
+      ]
+    },
+    {
+      "puzzleId": "P089",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P090",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P091",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P092",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P093",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P094",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P095",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P096",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P097",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P098",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P099",
+      "valid": true,
+      "errors": []
+    },
+    {
+      "puzzleId": "P100",
+      "valid": true,
+      "errors": []
+    }
+  ],
+  "timestamp": "2026-11-23T08:03:24.850Z"
+}

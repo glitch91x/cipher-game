@@ -1,46 +1,13 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
 generator client {
-  provider = "prisma-client-js"
+  provider = "prisma-client"
+  output   = "../generated/prisma"
 }
 
 datasource db {
   provider = "postgresql"
-}
-
-model PuzzlesPublic {
-  id        String          @id
-  messages  Json
-  createdAt DateTime        @default(now()) @map("created_at") @db.Timestamptz(6)
-  private   PuzzlesPrivate?
-  attempts  GameAttempt[]
-
-  @@map("puzzles_public")
-}
-
-model PuzzlesPrivate {
-  puzzleId       String        @id @map("puzzle_id")
-  keyword1       String        @map("keyword_1")
-  keyword2       String        @map("keyword_2")
-  correctAnswer  String        @map("correct_answer")
-  targetMetadata Json          @map("target_metadata")
-  createdAt      DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
-  puzzle         PuzzlesPublic @relation(fields: [puzzleId], references: [id], onDelete: Cascade)
-
-  @@map("puzzles_private")
-}
-
-model GameAttempt {
-  id              String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
-  userId          String        @map("user_id") @db.Uuid
-  puzzleId        String        @map("puzzle_id")
-  startedAt       DateTime?     @map("started_at") @db.Timestamptz(6)
-  submittedAt     DateTime?     @map("submitted_at") @db.Timestamptz(6)
-  submittedAnswer String?       @map("submitted_answer")
-  isCorrect       Boolean?      @map("is_correct")
-  status          String        @default("assigned")
-  puzzle          PuzzlesPublic @relation(fields: [puzzleId], references: [id])
-
-  @@unique([userId, puzzleId])
-  @@index([userId], map: "idx_game_attempts_user_id")
-  @@index([puzzleId], map: "idx_game_attempts_puzzle_id")
-  @@map("game_attempts")
 }

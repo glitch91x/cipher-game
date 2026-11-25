@@ -1,107 +1,179 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 226" width="100%" role="img" aria-label="CIPHER//60 System Highlights">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="100%" role="img" aria-label="CIPHER//60 Hero Banner">
   <defs>
-    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0C0C0F" />
-      <stop offset="100%" stop-color="#09090B" />
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0D10" />
+      <stop offset="60%" stop-color="#09090B" />
+      <stop offset="100%" stop-color="#0E1116" />
     </linearGradient>
+
+    <radialGradient id="topWash" cx="18%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#27272A" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#27272A" opacity="0.55" />
+    </pattern>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="panelClip">
+      <rect x="640" y="32" width="416" height="256" rx="12" />
+    </clipPath>
   </defs>
 
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Monaco, Consolas, monospace; }
 
-    @keyframes ringDraw {
-      0%, 100% { stroke-dashoffset: 32; }
-      50% { stroke-dashoffset: 8; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
     }
-    @keyframes barPulse1 {
-      0%, 100% { transform: scaleY(0.65); }
-      50% { transform: scaleY(1); }
+    @keyframes scanMove {
+      0% { transform: translateY(-28px); opacity: 0; }
+      12% { opacity: 1; }
+      88% { opacity: 1; }
+      100% { transform: translateY(150px); opacity: 0; }
     }
-    @keyframes barPulse2 {
-      0%, 100% { transform: scaleY(1); }
-      50% { transform: scaleY(0.55); }
+    @keyframes keyHighlight1 {
+      0%, 100% { stroke: #27272A; }
+      25%, 45% { stroke: #10B981; }
     }
-    @keyframes clockTick {
-      0% { transform: rotate(0deg); }
-      100% { transform: rotate(360deg); }
+    @keyframes keyHighlight2 {
+      0%, 100% { stroke: #27272A; }
+      55%, 75% { stroke: #3B82F6; }
     }
-    @keyframes checkPulse {
-      0%, 100% { opacity: 0.65; }
-      50% { opacity: 1; }
+    @keyframes otpGlow {
+      0%, 100% { stroke: #27272A; fill: #141418; }
+      50% { stroke: #3F3F46; fill: #18181D; }
+    }
+    @keyframes badgeFade {
+      0%, 60% { opacity: 0.45; }
+      80%, 95% { opacity: 1; }
+      100% { opacity: 0.45; }
     }
 
-    .ring-anim { stroke-dasharray: 126; animation: ringDraw 4.5s ease-in-out infinite; }
-    .bar-a { transform-origin: 500px 104px; animation: barPulse1 2.4s ease-in-out infinite; }
-    .bar-b { transform-origin: 511px 104px; animation: barPulse2 2.4s ease-in-out infinite; }
-    .bar-c { transform-origin: 522px 104px; animation: barPulse1 2.4s ease-in-out 0.4s infinite; }
-    .clock-hand { transform-origin: 766px 86px; animation: clockTick 10s linear infinite; }
-    .shield-ok { animation: checkPulse 3s ease-in-out infinite; }
+    .live-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    .scan-bar { animation: scanMove 4.8s ease-in-out infinite; }
+    .msg-target-1 { animation: keyHighlight1 4.8s ease-in-out infinite; }
+    .msg-target-2 { animation: keyHighlight2 4.8s ease-in-out infinite; }
+    .otp-1 { animation: otpGlow 3.6s ease-in-out 0.0s infinite; }
+    .otp-2 { animation: otpGlow 3.6s ease-in-out 0.3s infinite; }
+    .otp-3 { animation: otpGlow 3.6s ease-in-out 0.6s infinite; }
+    .otp-4 { animation: otpGlow 3.6s ease-in-out 0.9s infinite; }
+    .otp-5 { animation: otpGlow 3.6s ease-in-out 1.2s infinite; }
+    .otp-6 { animation: otpGlow 3.6s ease-in-out 1.5s infinite; }
+    .ok-pill { animation: badgeFade 4.8s ease-in-out infinite; }
   </style>
 
   
-  <rect x="1" y="1" width="1098" height="224" rx="14" fill="url(#panelBg)" stroke="#27272A" stroke-width="1.2" />
+  <rect x="1" y="1" width="1098" height="318" rx="14" fill="url(#bgGrad)" stroke="#27272A" stroke-width="1.2" />
+  <rect x="1" y="1" width="1098" height="318" rx="14" fill="url(#topWash)" />
+  <rect x="1" y="1" width="1098" height="318" rx="14" fill="url(#dotGrid)" opacity="0.5" />
 
   
-  <g>
-    <rect x="24" y="22" width="251" height="136" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
-    <text x="42" y="48" fill="#71717A" font-size="10" font-weight="600" letter-spacing="1.2" class="mono">ARCHIVE LENGTH</text>
-    <text x="42" y="92" fill="#FAFAFA" font-size="30" font-weight="800" class="sans">60 Msgs</text>
-    <text x="42" y="118" fill="#8E8E98" font-size="11.5" class="sans">Chronological dialogue</text>
-    <text x="42" y="135" fill="#71717A" font-size="11.5" class="sans">Zero target highlighting</text>
+  <rect x="44" y="38" width="276" height="28" rx="14" fill="#111114" stroke="#27272A" stroke-width="1" />
+  <circle cx="62" cy="52" r="3.5" fill="#10B981" class="live-dot" />
+  <text x="75" y="56" fill="#D4D4D8" font-size="10.5" font-weight="600" letter-spacing="1.2" class="mono">SERVER-AUTHORITATIVE ARCHIVE</text>
 
-    
-    <circle cx="232" cy="86" r="20" fill="none" stroke="#27272A" stroke-width="3.5" />
-    <circle cx="232" cy="86" r="20" fill="none" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round" transform="rotate(-90 232 86)" class="ring-anim" />
-    <text x="232" y="90" fill="#D4D4D8" font-size="10" font-weight="700" text-anchor="middle" class="mono">60</text>
+  
+  <text x="44" y="132" fill="#FAFAFA" font-size="54" font-weight="800" letter-spacing="-1" class="sans">
+    CIPHER<tspan fill="#10B981" font-weight="700">//</tspan>60
+  </text>
+
+  
+  <text x="44" y="172" fill="#D4D4D8" font-size="16" font-weight="500" class="sans">Dark-Mode Cyber-Investigation &amp; Communication Archive Game</text>
+  <text x="44" y="198" fill="#8E8E98" font-size="14.5" font-weight="400" class="sans">60 Chronological Messages • 2 Target Keywords • 1 Six-Digit Cipher</text>
+
+  
+  <g transform="translate(44, 236)">
+    <rect x="0" y="0" width="154" height="34" rx="8" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <circle cx="17" cy="17" r="3" fill="#3B82F6" />
+    <text x="29" y="21" fill="#E4E4E7" font-size="11" font-weight="600" letter-spacing="0.6" class="mono">60-MSG ARCHIVE</text>
+
+    <rect x="166" y="0" width="146" height="34" rx="8" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <circle cx="183" cy="17" r="3" fill="#10B981" />
+    <text x="195" y="21" fill="#E4E4E7" font-size="11" font-weight="600" letter-spacing="0.6" class="mono">ZERO-LEAK RLS</text>
+
+    <rect x="324" y="0" width="174" height="34" rx="8" fill="#111114" stroke="#27272A" stroke-width="1" />
+    <circle cx="341" cy="17" r="3" fill="#A1A1AA" />
+    <text x="353" y="21" fill="#E4E4E7" font-size="11" font-weight="600" letter-spacing="0.6" class="mono">HMAC-SHA256 AUTH</text>
   </g>
 
   
-  <g>
-    <rect x="291" y="22" width="251" height="136" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
-    <text x="309" y="48" fill="#71717A" font-size="10" font-weight="600" letter-spacing="1.2" class="mono">TARGET SIGNALS</text>
-    <text x="309" y="92" fill="#FAFAFA" font-size="30" font-weight="800" class="sans">2 Keys</text>
-    <text x="309" y="118" fill="#8E8E98" font-size="11.5" class="sans">3 occurrences per word</text>
-    <text x="309" y="135" fill="#71717A" font-size="11.5" class="sans">6-digit chronological code</text>
+  <rect x="640" y="32" width="416" height="256" rx="12" fill="#0C0C0F" stroke="#27272A" stroke-width="1.2" />
+
+  <g clip-path="url(#panelClip)">
+    
+    <rect x="640" y="32" width="416" height="36" fill="#111114" />
+    <line x1="640" y1="68" x2="1056" y2="68" stroke="#27272A" stroke-width="1" />
+    <text x="658" y="54" fill="#A1A1AA" font-size="10" font-weight="600" letter-spacing="1.4" class="mono">CONVERSATION ARCHIVE</text>
+    <circle cx="984" cy="50" r="3" fill="#10B981" class="live-dot" />
+    <text x="994" y="54" fill="#FAFAFA" font-size="11" font-weight="700" class="mono">29:42</text>
 
     
-    <rect x="496" y="74" width="7" height="30" rx="3" fill="#3B82F6" opacity="0.85" class="bar-a" />
-    <rect x="507" y="66" width="7" height="38" rx="3" fill="#10B981" opacity="0.9" class="bar-b" />
-    <rect x="518" y="78" width="7" height="26" rx="3" fill="#A1A1AA" opacity="0.8" class="bar-c" />
-  </g>
-
-  
-  <g>
-    <rect x="558" y="22" width="251" height="136" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
-    <text x="576" y="48" fill="#71717A" font-size="10" font-weight="600" letter-spacing="1.2" class="mono">SERVER CLOCK</text>
-    <text x="576" y="92" fill="#FAFAFA" font-size="30" font-weight="800" class="sans">30 Min</text>
-    <text x="576" y="118" fill="#8E8E98" font-size="11.5" class="sans">PostgreSQL timestamps</text>
-    <text x="576" y="135" fill="#71717A" font-size="11.5" class="sans">Persists across refreshes</text>
+    <rect x="640" y="76" width="416" height="26" fill="url(#scanGrad)" class="scan-bar" />
 
     
-    <circle cx="766" cy="86" r="19" fill="none" stroke="#27272A" stroke-width="2.5" />
-    <circle cx="766" cy="86" r="2.2" fill="#F59E0B" />
-    <line x1="766" y1="86" x2="766" y2="73" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" class="clock-hand" />
-  </g>
-
-  
-  <g>
-    <rect x="825" y="22" width="251" height="136" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
-    <text x="843" y="48" fill="#71717A" font-size="10" font-weight="600" letter-spacing="1.2" class="mono">ANTI-CHEAT</text>
-    <text x="843" y="92" fill="#10B981" font-size="30" font-weight="800" class="sans">0 Leaks</text>
-    <text x="843" y="118" fill="#8E8E98" font-size="11.5" class="sans">Strict RLS + atomic RPCs</text>
-    <text x="843" y="135" fill="#71717A" font-size="11.5" class="sans">Constant-time OTP check</text>
+    <text x="656" y="102" fill="#52525B" font-size="9.5" class="mono">06</text>
+    <rect x="676" y="84" width="212" height="28" rx="8" fill="#16161A" stroke="#27272A" stroke-width="1" class="msg-target-1" />
+    <rect x="688" y="95" width="76" height="5" rx="2.5" fill="#52525B" />
+    <rect x="770" y="95" width="42" height="5" rx="2.5" fill="#10B981" opacity="0.85" />
+    <rect x="818" y="95" width="54" height="5" rx="2.5" fill="#52525B" />
 
     
-    <g class="shield-ok">
-      <circle cx="1034" cy="86" r="19" fill="#0A1F18" stroke="#10B981" stroke-width="2" />
-      <path d="M1026 86 L1031.5 91.5 L1042 80.5" fill="none" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1032" y="138" fill="#52525B" font-size="9.5" class="mono">14</text>
+    <rect x="822" y="120" width="202" height="28" rx="8" fill="#181D26" stroke="#27272A" stroke-width="1" />
+    <rect x="836" y="131" width="112" height="5" rx="2.5" fill="#71717A" />
+    <rect x="954" y="131" width="52" height="5" rx="2.5" fill="#52525B" />
+
+    
+    <text x="656" y="174" fill="#52525B" font-size="9.5" class="mono">23</text>
+    <rect x="676" y="156" width="184" height="28" rx="8" fill="#16161A" stroke="#27272A" stroke-width="1" />
+    <rect x="688" y="167" width="96" height="5" rx="2.5" fill="#52525B" />
+    <rect x="790" y="167" width="54" height="5" rx="2.5" fill="#3F3F46" />
+
+    
+    <text x="1032" y="210" fill="#52525B" font-size="9.5" class="mono">37</text>
+    <rect x="802" y="192" width="222" height="28" rx="8" fill="#181D26" stroke="#27272A" stroke-width="1" class="msg-target-2" />
+    <rect x="816" y="203" width="60" height="5" rx="2.5" fill="#71717A" />
+    <rect x="882" y="203" width="48" height="5" rx="2.5" fill="#3B82F6" opacity="0.9" />
+    <rect x="936" y="203" width="70" height="5" rx="2.5" fill="#71717A" />
+
+    
+    <line x1="640" y1="232" x2="1056" y2="232" stroke="#27272A" stroke-width="1" />
+    <rect x="640" y="232" width="416" height="56" fill="#101014" />
+    <text x="658" y="264" fill="#71717A" font-size="9.5" font-weight="600" letter-spacing="1.2" class="mono">CODE</text>
+
+    <g class="mono" font-size="14" font-weight="700" text-anchor="middle">
+      <rect x="706" y="244" width="36" height="32" rx="6" fill="#141418" stroke="#27272A" stroke-width="1" class="otp-1" />
+      <text x="724" y="265" fill="#FAFAFA">6</text>
+
+      <rect x="750" y="244" width="36" height="32" rx="6" fill="#141418" stroke="#27272A" stroke-width="1" class="otp-2" />
+      <text x="768" y="265" fill="#FAFAFA">5</text>
+
+      <rect x="794" y="244" width="36" height="32" rx="6" fill="#141418" stroke="#27272A" stroke-width="1" class="otp-3" />
+      <text x="812" y="265" fill="#FAFAFA">8</text>
+
+      <rect x="838" y="244" width="36" height="32" rx="6" fill="#141418" stroke="#27272A" stroke-width="1" class="otp-4" />
+      <text x="856" y="265" fill="#FAFAFA">8</text>
+
+      <rect x="882" y="244" width="36" height="32" rx="6" fill="#141418" stroke="#27272A" stroke-width="1" class="otp-5" />
+      <text x="900" y="265" fill="#FAFAFA">5</text>
+
+      <rect x="926" y="244" width="36" height="32" rx="6" fill="#141418" stroke="#27272A" stroke-width="1" class="otp-6" />
+      <text x="944" y="265" fill="#FAFAFA">6</text>
+    </g>
+
+    
+    <g class="ok-pill">
+      <rect x="976" y="246" width="64" height="28" rx="6" fill="#0A1F18" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+      <text x="1008" y="264" fill="#10B981" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8" class="mono">VALID</text>
     </g>
   </g>
-
-  
-  <rect x="24" y="174" width="1052" height="32" rx="7" fill="#0D0D10" stroke="#27272A" stroke-width="1" />
-  <text x="550" y="194" fill="#A1A1AA" font-size="11" text-anchor="middle" letter-spacing="0.4" class="mono">
-    Passwordless College_ID Auth  •  Multi-Session Play  •  Unlimited Retries  •  Best-Time Leaderboard  •  18-Rule Validator
-  </text>
 </svg>

@@ -1,8 +1,12 @@
 node_modules/
 dist/
 .cache/
+.next/
+out/
+*.tsbuildinfo
 .env
 .env.local
+supabase/.temp/
 cipher-debug.json
 generated-puzzles-public.json
 generated-puzzles-private.json

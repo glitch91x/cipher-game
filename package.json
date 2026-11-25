@@ -1,9 +1,12 @@
 {
-  "name": "cipher-engine-huggingface",
+  "name": "cipher-60",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "generate": "tsx src/index.ts",
     "generate:llm": "tsx src/index.ts --llm",
     "generate:import": "tsx src/import.ts",
@@ -14,7 +17,12 @@
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.0",
+    "postcss": "^8.5.33",
     "prisma": "^7.10.1",
+    "tailwindcss": "^3.4.19",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   },
@@ -24,6 +32,30 @@
     "@supabase/server": "^1.9.2",
     "@supabase/ssr": "^0.12.7",
     "@supabase/supabase-js": "^2.119.2",
-    "dotenv": "^16.4.7"
-  }
+    "dotenv": "^16.4.7",
+    "framer-motion": "^12.43.0",
+    "geist": "^1.9.2",
+    "lucide-react": "^1.78.0",
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "description": "A 60-message reading puzzle wrapped in a small, server-authoritative web game. Players register with a username and college ID, read one recovered conversation, find two repeated keywords, turn the word counts of six messages into a six-digit code, and race a 30-minute clock.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glitch91x/cipher-game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/glitch91x/cipher-game/issues"
+  },
+  "homepage": "https://github.com/glitch91x/cipher-game#readme"
 }

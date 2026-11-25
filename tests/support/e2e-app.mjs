@@ -247,7 +247,7 @@ try {
     const { status, text } = await call("/rules", { jar: pilot });
     assert.equal(status, 200);
     const clean = visibleText(text);
-    assert.match(clean, /How the archive works/i);
+    assert.match(clean, /How to play CIPHER\/\/60/i);
     assert.match(clean, /minute limit/i);
     assert.match(clean, /Start new game/i);
     assert.match(clean, /0 \/ 97 puzzles played/i);
